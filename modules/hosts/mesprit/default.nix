@@ -3,7 +3,7 @@
 { self, inputs, ... }:
 
 { 
-  flake.nixosConfigurations.mesprit = input.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.mesprit = inputs.nixpkgs.lib.nixosSystem {
     modules = with self.nixosModules; [
       base
       mespritConfiguration

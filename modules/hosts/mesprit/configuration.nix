@@ -10,7 +10,7 @@
     programs.bash = {
       completion.enable = true;
       shellAliases = {
-        nrs = "sudo nixos-rebuild switch --flake ~/nix-dendritic/.#mesprit"
+        nrs = "sudo nixos-rebuild switch --flake ~/nix-dendritic/.#mesprit";
       };
     };
 
