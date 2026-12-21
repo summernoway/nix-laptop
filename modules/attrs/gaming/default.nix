@@ -12,4 +12,11 @@
   {
     imports = modules;
   };
+  
+  # assorted gaming-related packages go here
+  environment.systemPackages = with pkgs; [
+    dolphin-emu
+    itgmania
+    yarg
+  ];
 }
