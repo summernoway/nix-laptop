@@ -6,7 +6,7 @@
     let 
       modules = with self.nixosModules; [
         networkManager
-        gnome
+        plasma
         firefox
       ];
     in 
