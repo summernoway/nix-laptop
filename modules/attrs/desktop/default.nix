@@ -5,10 +5,11 @@
   flake.nixosModules.desktop = {...}: 
     let 
       modules = with self.nixosModules; [
+        audio
+        bluetooth
+        firefox
         networkManager
         plasma
-        firefox
-        bluetooth
       ];
     in 
 
