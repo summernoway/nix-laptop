@@ -12,8 +12,7 @@
       btop
       cifs-utils
       vim
-      p7zip
-      p7zip-rar
+      _7zz-rar
     ];
     
     # base configuration

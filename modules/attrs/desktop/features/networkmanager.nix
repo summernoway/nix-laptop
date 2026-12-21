@@ -1,7 +1,7 @@
 { ... }: 
 
 {
-  flake.nixosModules.networkmanager = { ... }:
+  flake.nixosModules.networkManager = { ... }:
   {
     networking = {
       networkmanager = {

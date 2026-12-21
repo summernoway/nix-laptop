@@ -8,13 +8,11 @@
         networkManager
         plasma
         firefox
+        bluetooth
       ];
     in 
 
   {
     imports = modules;
   };
-  
-  hardware.graphics.enable = true;
-
 }

@@ -9,6 +9,7 @@
       mespritConfiguration
       userSummer
       desktop
+      gaming
     ];
   };
 }

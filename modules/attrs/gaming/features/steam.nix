@@ -1,7 +1,7 @@
 { ... }:
 
 {
-  flake.nixosModules.steam: { config, pkgs, ... }:
+  flake.nixosModules.steam = { config, pkgs, ... }:
   {
     programs = {
       steam = {
