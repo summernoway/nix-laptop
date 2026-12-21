@@ -5,11 +5,14 @@
   flake.nixosModules.gaming = {...}: 
     let 
       modules = with self.nixosModules; [
-
+        steam
       ];
     in 
 
   {
     imports = modules;
   };
+  
+  hardware.graphics.enable32Bit = true;
+
 }

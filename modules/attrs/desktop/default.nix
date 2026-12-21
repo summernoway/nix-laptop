@@ -14,4 +14,7 @@
   {
     imports = modules;
   };
+  
+  hardware.graphics.enable = true;
+
 }
