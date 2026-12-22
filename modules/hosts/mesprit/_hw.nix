@@ -12,6 +12,7 @@
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
+  boot.supportedFilesystems = [ "nfs" ];
 
   fileSystems."/" =
     { device = "/dev/disk/by-uuid/6ab7a546-aeb0-42fe-b3f1-39df88a98530";
@@ -27,6 +28,19 @@
   swapDevices =
     [ { device = "/dev/disk/by-uuid/2a18815e-82f6-4c0e-91eb-d2241690cd25"; }
     ];
+
+  # NFS mounts
+  fileSystems."/mnt/bebishare" = 
+    { device = "192.168.178.34:/export/bebishare";
+      fsType = "nfs4";
+      options = [ "x-systemd.automount" "noauto" ]; 
+    };
+
+  fileSystems."/mnt/moosicgame" = 
+    { device = "192.168.178.34:/export/moosicgame";
+      fsType = "nfs4";
+      options = [ "x-systemd.automount" "noauto" ]; 
+    };
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
