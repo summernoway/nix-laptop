@@ -3,6 +3,8 @@
 {
   flake.nixosModules.mespritConfiguration = { config, pkgs, ... }: 
   {
+    networking.hostName = "mesprit";
+
     environment.systemPackages = with pkgs; [
       hyfetch
     ];

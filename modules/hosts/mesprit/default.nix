@@ -10,6 +10,7 @@
       mespritConfiguration
       userSummer
       desktop
+      devel
       gaming
     ];
   };

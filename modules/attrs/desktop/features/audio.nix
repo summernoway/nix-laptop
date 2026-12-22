@@ -3,7 +3,7 @@
 {
   flake.nixosModules.audio = { ... }:
   {
-    security.rkit.enable = true;
+    security.rtkit.enable = true;
 
     services.pipewire = {
       enable = true;
