@@ -2,21 +2,15 @@
 { self, ... }:
 
 {
-  flake.nixosModules.gaming = {...}: 
+  flake.nixosModules.gaming = { ...}: 
     let 
       modules = with self.nixosModules; [
+        games
         steam
       ];
     in 
 
   {
     imports = modules;
-  };
-  
-  # assorted gaming-related packages go here
-  environment.systemPackages = with pkgs; [
-    dolphin-emu
-    itgmania
-    yarg
-  ];
+  };  
 }
