@@ -11,6 +11,39 @@
       yarg
       wine
     ];
+
+    programs.nix-ld.enable = true;
+    programs.nix-ld.libraries = with pkgs; [
+        # Add any missing dynamic libraries for unpackaged programs
+        # here, NOT in environment.systemPackages
+        alsa-lib
+        hidapi
+        ibus
+        libjack2
+        libdecor
+        libthai
+        fribidi
+        libGL
+        libpulseaudio
+        libusb1
+        libx11
+        libxcursor
+        libxext
+        libxfixes
+        libxi
+        libxinerama
+        libxkbcommon
+        libxrandr
+        libxrender
+        libxscrnsaver
+        libxtst
+        mesa
+        pipewire
+        sndio
+        vulkan-loader
+        wayland
+    ];
+
   };
 }
 
