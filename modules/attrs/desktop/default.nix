@@ -13,10 +13,6 @@
       ];
     in 
 
-    environment.systemPackages = with pkgs; [
-      mpv
-    ];
-
   {
     imports = modules;
   };
