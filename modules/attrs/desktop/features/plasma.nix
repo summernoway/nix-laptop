@@ -9,6 +9,8 @@
     };
     environment.systemPackages = with pkgs; [
       mpv
+      
+      kdePackages.karousel 
     ]; 
   };
 }
